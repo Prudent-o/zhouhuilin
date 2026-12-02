@@ -18,7 +18,7 @@ redirect_from:
 </div>
 
 <div class="lang-en" markdown="1">
-I am **Huilin Zhou (周晖林)**, a direct-entry Ph.D. student in the 2025 cohort at the **University of Science and Technology of China (USTC)**. I am enrolled in a joint Ph.D. program with the **Institute of Artificial Intelligence, China Telecom (TeleAI)**. I conduct research under the joint supervision of [Jian Zhao](https://zhaoj9014.github.io/) and [Lan Zhang](https://cs.ustc.edu.cn/2020/0706/c23235a460088/page.htm) as a member of [Prof. Xuelong Li](http://xuelongli.cn/en.php)'s team.
+I am **Huilin Zhou (周晖林)**, a Ph.D. student at the **University of Science and Technology of China (USTC)**, in a joint doctoral training program with the **Institute of Artificial Intelligence, China Telecom (TeleAI)**. I began my Ph.D. in 2025 and am co-advised by [Jian Zhao](https://zhaoj9014.github.io/) and [Lan Zhang](https://cs.ustc.edu.cn/2020/0706/c23235a460088/page.htm). I am also a member of [Prof. Xuelong Li](http://xuelongli.cn/en.php)’s research team.
 
 My current interests mainly lie in **trustworthy and efficient agents**, **multimodal models**, and **text-to-image models**, as well as related foundational and practical problems. So far, I have worked on **self-evolving jailbreak optimization**, **multi-agent safety evaluation**, and **safer text-to-image generation**. More information can be found on [Google Scholar](https://scholar.google.com/citations?hl=zh-CN&user=MUalzPoAAAAJ) and [ORCID](https://orcid.org/0009-0002-8139-0911).
 </div>
