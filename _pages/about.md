@@ -12,13 +12,13 @@ redirect_from:
 # 🧑‍🎓 <span class="lang-zh">关于我</span><span class="lang-en">About Me</span>
 
 <div class="lang-zh" markdown="1">
-我是**周晖林（Huilin Zhou）**，现为**中国科学技术大学（USTC）**与**中国电信人工智能研究院（TeleAI）**联合培养博士一年级学生，在[赵健老师](https://zhaoj9014.github.io/)和[张兰老师](https://cs.ustc.edu.cn/2020/0706/c23235a460088/page.htm)共同指导下，于[李学龙教授](http://xuelongli.cn/en.php)团队开展研究。
+我是**周晖林（Huilin Zhou）**，现为**中国科学技术大学（USTC）**与**中国电信人工智能研究院（TeleAI）**联合培养的 2025 级直博生，在[赵健老师](https://zhaoj9014.github.io/)和[张兰老师](https://cs.ustc.edu.cn/2020/0706/c23235a460088/page.htm)共同指导下，于[李学龙教授](http://xuelongli.cn/en.php)团队开展研究。
 
 我目前主要关注 **可信与高效的智能体**、**多模态模型**，以及**文生图模型**等方向，也对相关的基础问题与实际应用问题持续保持兴趣。到目前为止，我做过一些**自演进越狱优化**、**多智能体安全评测**、以及**更安全的文生图生成**等工作。更多信息可见 [Google Scholar](https://scholar.google.com/citations?hl=zh-CN&user=MUalzPoAAAAJ) 与 [ORCID](https://orcid.org/0009-0002-8139-0911)。
 </div>
 
 <div class="lang-en" markdown="1">
-I am **Huilin Zhou (周晖林)**, a first-year Ph.D. student jointly trained by the **University of Science and Technology of China (USTC)** and the **Institute of Artificial Intelligence, China Telecom (TeleAI)**. I conduct research under the joint supervision of [Jian Zhao](https://zhaoj9014.github.io/) and [Lan Zhang](https://cs.ustc.edu.cn/2020/0706/c23235a460088/page.htm) as a member of [Prof. Xuelong Li](http://xuelongli.cn/en.php)'s team.
+I am **Huilin Zhou (周晖林)**, a 2025-cohort direct-entry Ph.D. student jointly trained by the **University of Science and Technology of China (USTC)** and the **Institute of Artificial Intelligence, China Telecom (TeleAI)**. I conduct research under the joint supervision of [Jian Zhao](https://zhaoj9014.github.io/) and [Lan Zhang](https://cs.ustc.edu.cn/2020/0706/c23235a460088/page.htm) as a member of [Prof. Xuelong Li](http://xuelongli.cn/en.php)'s team.
 
 My current interests mainly lie in **trustworthy and efficient agents**, **multimodal models**, and **text-to-image models**, as well as related foundational and practical problems. So far, I have worked on **self-evolving jailbreak optimization**, **multi-agent safety evaluation**, and **safer text-to-image generation**. More information can be found on [Google Scholar](https://scholar.google.com/citations?hl=zh-CN&user=MUalzPoAAAAJ) and [ORCID](https://orcid.org/0009-0002-8139-0911).
 </div>
@@ -267,8 +267,8 @@ Yuhang Wang, Jian Zhao, Tianle Zhang, **Huilin Zhou**, Rui Feng
 <span class='anchor' id="education"></span>
 # 🎓 <span class="lang-zh">教育经历</span><span class="lang-en">Education</span>
 
-- <span class="lang-zh">*2025.09 – 至今，博士研究生*，中国科学技术大学（USTC），合肥</span><span class="lang-en">*2025.09 – Present, Ph.D. Student*, University of Science and Technology of China (USTC), Hefei, China</span>
-- <span class="lang-zh">*2025.09 – 至今，联合培养博士生*，中国电信人工智能研究院（TeleAI），北京</span><span class="lang-en">*2025.09 – Present, Joint Ph.D. Researcher*, Institute of Artificial Intelligence, China Telecom (TeleAI), Beijing, China</span>
+- <span class="lang-zh">*2025.09 – 至今，2025 级直博生*，中国科学技术大学（USTC），合肥</span><span class="lang-en">*2025.09 – Present, Direct-Entry Ph.D. Student (2025 Cohort)*, University of Science and Technology of China (USTC), Hefei, China</span>
+- <span class="lang-zh">*2025.09 – 至今，联合培养直博生*，中国电信人工智能研究院（TeleAI），北京</span><span class="lang-en">*2025.09 – Present, Joint Direct-Entry Ph.D. Student*, Institute of Artificial Intelligence, China Telecom (TeleAI), Beijing, China</span>
 
 <div class="visitor-map-widget page-utility-widget">
   <script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=TFIkLzfa7OzsbbFuAqpak9ZU0tZCm4KrWsel8RSTSUM&cl=ffffff&w=a"></script>
