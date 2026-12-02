@@ -27,7 +27,7 @@ My current interests mainly lie in **trustworthy and efficient agents**, **multi
 # 🎉 <span class="lang-zh">动态</span><span class="lang-en">News</span>
 
 <ul class="news-list">
-  <li><span class="lang-zh"><strong>2026 年 12 月 2 日.</strong> 📝 <strong>TrustGuard: Persistent Trust-State Governance for Personalized LLM Agent Safety</strong> 目前处于 <strong>Under Review</strong>。</span><span class="lang-en"><strong>December 2, 2026.</strong> 📝 <strong>TrustGuard: Persistent Trust-State Governance for Personalized LLM Agent Safety</strong> is currently <strong>Under Review</strong>.</span></li>
+  <li><span class="lang-zh"><strong>2026 年 12 月.</strong> 🔥 <strong>ACCORD</strong> 与 <strong>When Refusal Falls Out of Phase</strong> 被 <strong>AAAI（CCF-A）</strong> 接收，分别为一作和共同第一作者论文。</span><span class="lang-en"><strong>December 2026.</strong> 🔥 <strong>ACCORD</strong> and <strong>When Refusal Falls Out of Phase</strong> were accepted to <strong>AAAI (CCF-A)</strong> as first-author and co-first-author papers, respectively.</span></li>
   <li><span class="lang-zh"><strong>2026 年 10 月 9 日.</strong> 🏅 获评 <strong>NeurIPS 2026 Top Reviewer</strong>。</span><span class="lang-en"><strong>October 9, 2026.</strong> 🏅 Recognized as a <strong>NeurIPS 2026 Top Reviewer</strong>.</span></li>
   <li><span class="lang-zh"><strong>2026 年 9 月 25 日.</strong> 🔥 <strong>Decoupled Safety Control（DSC）</strong> 被 <strong>NeurIPS 2026（CCF-A）</strong> 接收。</span><span class="lang-en"><strong>September 25, 2026.</strong> 🔥 <strong>Decoupled Safety Control (DSC)</strong> was accepted to <strong>NeurIPS 2026 (CCF-A)</strong>.</span></li>
   <li><span class="lang-zh"><strong>2026 年 7 月.</strong> 🔥 <strong>Never compromise with vulnerabilities: a comprehensive survey on AI governance</strong> 被 <strong>Science China Information Sciences（SCIS，CCF-A）</strong> 接收。</span><span class="lang-en"><strong>July 2026.</strong> 🔥 <strong>Never compromise with vulnerabilities: a comprehensive survey on AI governance</strong> was accepted by <strong>Science China Information Sciences (SCIS, CCF-A)</strong>.</span></li>
@@ -53,16 +53,16 @@ My current interests mainly lie in **trustworthy and efficient agents**, **multi
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge-under-review">🎨 Under Review</div><img src="{{ '/images/accord.png' | relative_url }}" alt="ACCORD" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge-accepted">🔥 AAAI · CCF-A</div><img src="{{ '/images/accord.png' | relative_url }}" alt="ACCORD" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **ACCORD: Training-Free Continuation Correction for Safe Text-to-Image Generation**
 
 **Huilin Zhou**, Jian Zhao, Wentao Hu, Yuhang Wang, Tianle Zhang, Lan Zhang, Xuelong Li
 
-<span class="lang-zh">审稿中。</span><span class="lang-en">Under review.</span>
+<span class="lang-zh">AAAI Conference on Artificial Intelligence（AAAI），已接收。</span><span class="lang-en">AAAI Conference on Artificial Intelligence (AAAI), Accepted.</span>
 
-<div class="paper-flags"><span class="paper-status"><span class="lang-zh">审稿中</span><span class="lang-en">Under Review</span></span><span><span class="lang-zh">安全生成</span><span class="lang-en">Safe Generation</span></span><span><span class="lang-zh">文生图</span><span class="lang-en">Text-to-Image</span></span></div>
+<div class="paper-flags"><span class="paper-rank">🔥 CCF-A</span><span class="paper-status"><span class="lang-zh">已接收</span><span class="lang-en">Accepted</span></span><span><span class="lang-zh">安全生成</span><span class="lang-en">Safe Generation</span></span><span><span class="lang-zh">文生图</span><span class="lang-en">Text-to-Image</span></span></div>
 </div>
 </div>
 
@@ -76,6 +76,19 @@ My current interests mainly lie in **trustworthy and efficient agents**, **multi
 <span class="lang-zh">Advances in Neural Information Processing Systems（NeurIPS 2026），已接收。</span><span class="lang-en">Advances in Neural Information Processing Systems (NeurIPS 2026), Accepted.</span>
 
 <div class="paper-flags"><span class="paper-rank">🔥 CCF-A</span><span class="paper-status"><span class="lang-zh">已接收</span><span class="lang-en">Accepted</span></span><span><span class="lang-zh">扩散模型安全</span><span class="lang-en">Diffusion Safety</span></span><span><span class="lang-zh">引导控制</span><span class="lang-en">Guidance Control</span></span></div>
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge-accepted">🔥 AAAI · CCF-A</div><img src="{{ '/images/refusal-phase.png' | relative_url }}" alt="When Refusal Falls Out of Phase" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**When Refusal Falls Out of Phase: Tracing Long-Context Refusal Instability to Causal RoPE Routes**
+
+Minghao Sun, Jian Zhao, **Huilin Zhou**, Jun Zhang, Ronghan Wei, Kai Wang, Tianle Zhang, Zhaofeng He
+
+<span class="lang-zh">AAAI Conference on Artificial Intelligence（AAAI），已接收；共同第一作者论文。</span><span class="lang-en">AAAI Conference on Artificial Intelligence (AAAI), Accepted; co-first-author paper.</span>
+
+<div class="paper-flags"><span class="paper-rank">🔥 CCF-A</span><span class="paper-status"><span class="lang-zh">已接收</span><span class="lang-en">Accepted</span></span><span><span class="lang-zh">长上下文安全</span><span class="lang-en">Long-Context Safety</span></span><span><span class="lang-zh">RoPE 路由</span><span class="lang-en">RoPE Routing</span></span></div>
 </div>
 </div>
 
@@ -184,7 +197,7 @@ Yilu Zhong, Jian Zhao, **Huilin Zhou**, Tianle Zhang, Shangquan Sun, Xuelong Li
 
 Yuming Liu, Jian Zhao, Kai Wang, **Huilin Zhou**, Tianle Zhang, Lan Zhang, Xuelong Li
 
-<span class="lang-zh"><strong>状态：Under Review（审稿中）。</strong></span><span class="lang-en"><strong>Status: Under Review.</strong></span>
+<span class="lang-zh">审稿中。</span><span class="lang-en">Under review.</span>
 
 <div class="paper-flags"><span class="paper-status"><span class="lang-zh">审稿中</span><span class="lang-en">Under Review</span></span><span><span class="lang-zh">Agent 安全</span><span class="lang-en">Agent Safety</span></span><span><span class="lang-zh">个性化治理</span><span class="lang-en">Personalized Governance</span></span></div>
 </div>
