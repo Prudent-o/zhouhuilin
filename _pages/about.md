@@ -27,6 +27,7 @@ My current interests mainly lie in **trustworthy and efficient agents**, **multi
 # 🎉 <span class="lang-zh">动态</span><span class="lang-en">News</span>
 
 <ul class="news-list">
+  <li><span class="lang-zh"><strong>2026 年 12 月 2 日.</strong> 📝 <strong>TrustGuard: Persistent Trust-State Governance for Personalized LLM Agent Safety</strong> 目前处于 <strong>Under Review</strong>。</span><span class="lang-en"><strong>December 2, 2026.</strong> 📝 <strong>TrustGuard: Persistent Trust-State Governance for Personalized LLM Agent Safety</strong> is currently <strong>Under Review</strong>.</span></li>
   <li><span class="lang-zh"><strong>2026 年 10 月 9 日.</strong> 🏅 获评 <strong>NeurIPS 2026 Top Reviewer</strong>。</span><span class="lang-en"><strong>October 9, 2026.</strong> 🏅 Recognized as a <strong>NeurIPS 2026 Top Reviewer</strong>.</span></li>
   <li><span class="lang-zh"><strong>2026 年 9 月 25 日.</strong> 🔥 <strong>Decoupled Safety Control（DSC）</strong> 被 <strong>NeurIPS 2026（CCF-A）</strong> 接收。</span><span class="lang-en"><strong>September 25, 2026.</strong> 🔥 <strong>Decoupled Safety Control (DSC)</strong> was accepted to <strong>NeurIPS 2026 (CCF-A)</strong>.</span></li>
   <li><span class="lang-zh"><strong>2026 年 7 月.</strong> 🔥 <strong>Never compromise with vulnerabilities: a comprehensive survey on AI governance</strong> 被 <strong>Science China Information Sciences（SCIS，CCF-A）</strong> 接收。</span><span class="lang-en"><strong>July 2026.</strong> 🔥 <strong>Never compromise with vulnerabilities: a comprehensive survey on AI governance</strong> was accepted by <strong>Science China Information Sciences (SCIS, CCF-A)</strong>.</span></li>
@@ -183,7 +184,7 @@ Yilu Zhong, Jian Zhao, **Huilin Zhou**, Tianle Zhang, Shangquan Sun, Xuelong Li
 
 Yuming Liu, Jian Zhao, Kai Wang, **Huilin Zhou**, Tianle Zhang, Lan Zhang, Xuelong Li
 
-<span class="lang-zh">审稿中。</span><span class="lang-en">Under review.</span>
+<span class="lang-zh"><strong>状态：Under Review（审稿中）。</strong></span><span class="lang-en"><strong>Status: Under Review.</strong></span>
 
 <div class="paper-flags"><span class="paper-status"><span class="lang-zh">审稿中</span><span class="lang-en">Under Review</span></span><span><span class="lang-zh">Agent 安全</span><span class="lang-en">Agent Safety</span></span><span><span class="lang-zh">个性化治理</span><span class="lang-en">Personalized Governance</span></span></div>
 </div>
